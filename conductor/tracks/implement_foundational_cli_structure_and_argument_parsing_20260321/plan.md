@@ -1,7 +1,7 @@
 # Implementation Plan: Implement foundational CLI structure and argument parsing
 
 ## Phase 1: Dependency and Project Setup
-- [ ] Task: Add `clap` dependency for argument parsing
+- [~] Task: Add `clap` dependency for argument parsing
     - [ ] Update `Cargo.toml` with `clap` and its derive features
     - [ ] Run `cargo build` to verify dependency resolution
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Dependency and Project Setup' (Protocol in workflow.md)
